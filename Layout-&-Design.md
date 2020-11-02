@@ -1,0 +1,1 @@
+![layout](https://github.com/kevinsuboy/pathfinding_visualizer/img/layout.png)
